@@ -75,12 +75,14 @@ body {
 
 .purpose,
 .about,
+.project,
 .contact {
   text-align: center;
 }
 
 .purpose h2,
 .about h2,
+.project h2,
 .contact h2 {
   margin: 0 0 14px;
   color: var(--burgundy);
@@ -107,6 +109,7 @@ body {
 }
 
 .about p,
+.project p,
 .contact p {
   margin: 0 auto;
   color: var(--muted);
@@ -115,6 +118,10 @@ body {
 }
 
 .about p {
+  max-width: 680px;
+}
+
+.project p {
   max-width: 680px;
 }
 
@@ -142,6 +149,7 @@ body {
 
 .footer-company,
 .footer-contact,
+.footer-links,
 .footer-copyright {
   margin: 0;
 }
@@ -152,6 +160,7 @@ body {
 }
 
 .footer-contact,
+.footer-links,
 .footer-copyright {
   font-size: 12px;
 }
@@ -161,12 +170,69 @@ body {
   text-underline-offset: 3px;
 }
 
-.footer-contact a:hover {
+.footer-contact a:hover,
+.footer-links a:hover {
   color: #fff;
+}
+
+.footer-links a {
+  color: inherit;
+  text-underline-offset: 3px;
 }
 
 .footer-copyright {
   color: rgb(232 223 209 / 75%);
+}
+
+.policy-content {
+  width: min(100%, 880px);
+  margin: 0 auto;
+  padding: 48px clamp(28px, 5vw, 72px) 64px;
+}
+
+.policy-home {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: var(--burgundy);
+  font-size: 14px;
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+
+.policy-content h1 {
+  margin: 0 0 8px;
+  color: var(--slate);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 4vw, 40px);
+  font-weight: 500;
+}
+
+.policy-content .policy-updated {
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.policy-content section {
+  margin-top: 24px;
+}
+
+.policy-content section h2 {
+  margin: 0 0 8px;
+  color: var(--slate);
+  font-size: 18px;
+}
+
+.policy-content p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.policy-content a {
+  color: var(--burgundy);
+  text-underline-offset: 3px;
 }
 
 @media (max-width: 680px) {
@@ -192,6 +258,7 @@ body {
 
   .purpose h2,
   .about h2,
+  .project h2,
   .contact h2 {
     margin-bottom: 10px;
     font-size: 11px;
@@ -203,7 +270,12 @@ body {
   }
 
   .about p,
+  .project p,
   .contact p {
     font-size: 15px;
+  }
+
+  .policy-content {
+    padding: 32px 22px 48px;
   }
 }
